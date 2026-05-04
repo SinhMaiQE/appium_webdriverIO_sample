@@ -1,0 +1,9 @@
+.idea/
+package-lock.json
+mochawesome-report/
+node_modules/
+
+# Environment
+.env
+.env.*
+!.env.example

@@ -1,0 +1,23 @@
+{
+  "name": "mobile-e2e-sample",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Sample mobile E2E automation (Appium + WebdriverIO + Mocha) — login-only example",
+  "main": "index.js",
+  "scripts": {
+    "test": "set NO_PROXY=127.0.0.1,localhost&& mocha e2e/login.test.js --timeout 120000 --reporter mochawesome"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "appium": "^3.1.2",
+    "appium-uiautomator2-driver": "^6.6.2",
+    "marge": "^1.0.1",
+    "mocha": "^11.7.5",
+    "mochawesome": "^7.1.4",
+    "mochawesome-merge": "^5.1.0",
+    "webdriverio": "^9.23.0",
+    "dotenv": "^16.4.7"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "associate": {
+    "admin": {
+      "username": "${ASSOCIATE_ADMIN_USERNAME}",
+      "password": "${ASSOCIATE_ADMIN_PASSWORD}"
+    }
+  }
+}
