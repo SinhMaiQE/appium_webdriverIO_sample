@@ -1,8 +1,6 @@
 {
-  "associate": {
-    "admin": {
-      "username": "${ASSOCIATE_ADMIN_USERNAME}",
-      "password": "${ASSOCIATE_ADMIN_PASSWORD}"
-    }
+  "account": {
+    "username": "${LOGIN_USERNAME}",
+    "password": "${LOGIN_PASSWORD}"
   }
 }

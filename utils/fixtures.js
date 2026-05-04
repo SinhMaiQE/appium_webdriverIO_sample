@@ -5,10 +5,10 @@ import Helper from './helpers.js';
 /**
  * Common test setup: creates context and reads login credentials.
  *
- * @param {string} loginRole - Dot-notation path in login.json, e.g. 'associate.admin'
+ * @param {string} loginRole - Dot-notation path in login.json, e.g. 'account'
  * @returns {Promise<{ context: testContext, helper: Helper, credentials: { username: string, password: string } }>}
  */
-export async function setupTest(loginRole = 'associate.admin') {
+export async function setupTest(loginRole = 'account') {
     const builder = new testContext.Builder();
     await builder.setup();
     const context = builder.build();
@@ -16,7 +16,7 @@ export async function setupTest(loginRole = 'associate.admin') {
     const helper = new Helper(context.driver);
     const login = await helper.readJSON('data/login.json');
 
-    // Resolve credentials from dot-notation path (e.g. 'associate.admin')
+    // Resolve credentials from dot-notation path (e.g. 'account')
     const credentials = loginRole.split('.').reduce((obj, key) => obj[key], login);
 
     return { context, helper, credentials };

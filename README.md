@@ -124,8 +124,8 @@ cp .env.example .env       # macOS / Linux
 
 ```ini
 # Credentials login
-ASSOCIATE_ADMIN_USERNAME=your_username
-ASSOCIATE_ADMIN_PASSWORD=your_password
+LOGIN_USERNAME=your_username
+LOGIN_PASSWORD=your_password
 
 # Appium
 APPIUM_HOST=127.0.0.1
@@ -351,7 +351,7 @@ describe('Home screen flow', function () {
     let context, helper, credentials, data;
 
     before(async () => {
-        ({ context, helper, credentials } = await setupTest('associate.admin'));
+        ({ context, helper, credentials } = await setupTest('account'));
         data = await helper.readJSON('data/home.json');
         // Login trước
         await context.loginPage.loginAssociateAssistantWithPIN(
@@ -424,7 +424,7 @@ helper.captureScreenshotOnFailure(ctx)  // chụp screenshot khi test fail
 
 ```js
 // Tạo context + đọc credentials
-const { context, helper, credentials } = await setupTest('associate.admin');
+const { context, helper, credentials } = await setupTest('account');
 
 // Đăng ký hooks tự động (screenshot khi fail + teardown)
 registerCleanupHooks(() => ({ context, helper }));
@@ -456,9 +456,3 @@ logLevel: 'debug',   // thay 'info' → 'debug'
 ```bash
 npx appium-doctor --android
 ```
-
----
-
-## License
-
-ISC

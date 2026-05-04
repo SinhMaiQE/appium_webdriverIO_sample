@@ -5,7 +5,7 @@ describe('Login flow', function () {
     let context, helper, credentials;
 
     before(async () => {
-        ({ context, helper, credentials } = await setupTest('associate.admin'));
+        ({ context, helper, credentials } = await setupTest('account'));
     });
 
     it('Login successfully with PIN', async () => {
