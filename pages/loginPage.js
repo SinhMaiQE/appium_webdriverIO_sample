@@ -128,7 +128,7 @@ export default class LoginPage extends basePage {
   }
 
   // Common Function
-  async loginAssociateAssistantWithPhoneLock(username, password) {
+  async loginWithPhoneLock(username, password) {
     await this.scrollTo(this.acceptBtn());
     await this.click(this.acceptBtn());
     await this.click(this.loginAssociateBtn());
@@ -138,22 +138,5 @@ export default class LoginPage extends basePage {
     await this.click(this.loginBtn());
     await this.click(this.withPhoneLock());
     await this.click(this.saveBtnLock());
-  }
-
-  async loginAssociateAssistantWithPIN(username, password, PIN = '1234') {
-    await this.scrollTo(this.acceptBtn());
-    await this.click(this.acceptBtn());
-    await this.click(this.loginAssociateBtn());
-    await this.click(this.alreadyRegisteredText());
-    await this.setText(this.employeeNumberFieldAccount(), username);
-    await this.setText(this.passwordField(), password);
-    await this.click(this.loginBtn());
-    await this.click(this.withPIN());
-    await this.click(this.saveBtnLock());
-    await this.setText(this.newmPIN(), PIN);
-    await this.setText(this.confirmmPIN(), PIN);
-    await this.click(this.submitBtnLogin());
-    await this.setText(this.entermPIN(), PIN);
-    await this.click(this.submitBtnLogin());
   }
 }

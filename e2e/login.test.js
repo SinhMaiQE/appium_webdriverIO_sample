@@ -9,7 +9,7 @@ describe('Login flow', function () {
     });
 
     it('Login successfully with PIN', async () => {
-        await context.loginPage.loginAssociateAssistantWithPIN(
+        await context.loginPage.loginWithPhoneLock(
             credentials.username,
             credentials.password
         );
