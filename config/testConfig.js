@@ -21,25 +21,25 @@ export const testConfig = {
   platform: env('TEST_PLATFORM', 'android').toLowerCase(),
 
   appium: {
-    host: env('APPIUM_HOST', '127.0.0.1'),
-    port: envInt('APPIUM_PORT', 4723),
-    autoStart: envBool('APPIUM_AUTO_START', true),
+    host: env('APPIUM_HOST'),
+    port: envInt('APPIUM_PORT'),
+    autoStart: envBool('APPIUM_AUTO_START'),
   },
 
   android: {
-    platformVersion: env('ANDROID_PLATFORM_VERSION', '14'),
-    deviceName: env('ANDROID_DEVICE_NAME', 'Android Device'),
-    udid: env('ANDROID_UDID', ''),
-    appPackage: env('ANDROID_APP_PACKAGE', 'com.example.sampleapp'),
-    appActivity: env('ANDROID_APP_ACTIVITY', 'com.example.sampleapp.MainActivity'),
-    app: path.resolve(env('ANDROID_APP_PATH', 'apps/build.apk')),
+    platformVersion: env('ANDROID_PLATFORM_VERSION'),
+    deviceName: env('ANDROID_DEVICE_NAME'),
+    udid: env('ANDROID_UDID'),
+    appPackage: env('ANDROID_APP_PACKAGE'),
+    appActivity: env('ANDROID_APP_ACTIVITY'),
+    app: path.resolve(env('ANDROID_APP_PATH')),
   },
 
   ios: {
-    platformVersion: env('IOS_PLATFORM_VERSION', '17.0'),
-    deviceName: env('IOS_DEVICE_NAME', 'iPhone 15'),
-    udid: env('IOS_UDID', 'auto'),
-    bundleId: env('IOS_BUNDLE_ID', 'com.example.sampleapp'),
-    app: path.resolve(env('IOS_APP_PATH', 'apps/build.ipa')),
+    platformVersion: env('IOS_PLATFORM_VERSION'),
+    deviceName: env('IOS_DEVICE_NAME'),
+    udid: env('IOS_UDID'),
+    bundleId: env('IOS_BUNDLE_ID'),
+    app: path.resolve(env('IOS_APP_PATH')),
   },
 };
