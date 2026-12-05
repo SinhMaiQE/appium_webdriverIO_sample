@@ -1,7 +1,12 @@
 .idea/
-package-lock.json
-mochawesome-report/
+.vscode/
 node_modules/
+package-lock.json
+
+# Reports & logs
+reports/
+mochawesome-report/
+*.log
 
 # Environment
 .env
